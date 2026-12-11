@@ -1,4 +1,4 @@
-Latar Belakang SIPRO:
+Latar Belakang SIPRO
 
 Perkembangan teknologi website mendorong sektor properti untuk mengalihkan pencarian 
 informasi dan transaksi ke platform digital. Studi mengenai pengembang properti 
